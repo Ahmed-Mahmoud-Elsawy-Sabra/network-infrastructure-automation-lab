@@ -11,7 +11,7 @@ The lab demonstrates:
 - Basic ACL examples
 - Python automation with Netmiko: configuration backups, device inventory, and reachability checks
 
-> **Important:** This repository contains the design, configuration templates, and automation code. It does not include a native Packet Tracer `.pkt` or GNS3 project file. Build the topology using the guide in `docs/topology.md`, then apply the matching configs. GNS3 device images and Packet Tracer files are vendor/tool-specific and cannot be generated reliably as plain text.
+**Lab status:** Configuration templates and automation scripts are included. A runnable Packet Tracer or GNS3 topology and live-device validation results are not yet included.
 
 ## Topology
 
@@ -50,7 +50,7 @@ Switch management IPs:
 - HQ-SW1: `10.10.99.2/24`, gateway `10.10.99.1`
 - BR-SW1: `10.20.99.2/24`, gateway `10.20.99.1`
 
-The Branch management VLAN 99 is included for consistency even though the initial business brief only listed two user VLANs.
+Both sites use VLAN 99 for switch management.
 
 ## Repository layout
 
@@ -139,7 +139,7 @@ Output is written to `reports/` and `backups/`.
 
 The scripts fail with a non-zero exit code if one or more devices fail. They do not modify device configuration.
 
-## Safety notes
+## Lab boundaries
 
 - Run this only against devices you own or are authorized to administer.
 - Start in an isolated lab. Do not paste sample ACLs into production without reviewing the impact.
